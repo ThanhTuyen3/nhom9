@@ -1,0 +1,24 @@
+{
+    // Use IntelliSense to learn about possible attributes.
+    // Hover to view descriptions of existing attributes.
+    // For more information, visit: https://go.microsoft.com/fwlink/?linkid=830387
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "type": "node",
+            "request": "launch",
+            "name": "Chạy Server Tài Chính (Port 5001)",
+            "skipFiles": [
+                "<node_internals>/**"
+            ],
+            "program": "${workspaceFolder}/server.js",
+            "envFile": "${workspaceFolder}/.env"
+        },
+        {
+            "type": "msedge",
+            "request": "launch",
+            "name": "Mở Web trên Trình duyệt",
+            "file": "${workspaceFolder}/index.html"
+        }
+    ]
+}
